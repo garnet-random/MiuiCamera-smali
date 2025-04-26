@@ -49,7 +49,7 @@
 .end method
 
 .method public static b([Landroid/hardware/camera2/params/StreamConfiguration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfiguration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfiguration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfiguration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/StreamConfigurationDuration;[Landroid/hardware/camera2/params/HighSpeedVideoConfiguration;Landroid/hardware/camera2/params/ReprocessFormatsMap;Z)Landroid/hardware/camera2/params/StreamConfigurationMap;
-    .locals 23
+    .locals 26
 
     const-string v1, "CameraConstructCompat"
 
@@ -61,7 +61,15 @@
 
     move-result v2
 
-    const/16 v5, 0x12
+    # length of the parameters
+    const/16 v5, 0x15
+
+    # heicUltraHDRStallDurations
+    const/16 v23, 0x11
+    # heicUltraHDRMinFrameDurations
+    const/16 v24, 0x10
+    # heicUltraHDRConfigurations
+    const/16 v25, 0xf
 
     const/16 v6, 0xe
 
@@ -91,7 +99,8 @@
 
     const/16 v19, 0x0
 
-    const/16 v3, 0xf
+    # index of highSpeedVideoConfigurations
+    const/16 v3, 0x12
 
     const/4 v4, 0x1
 
@@ -160,19 +169,31 @@
 
     aput-object v22, v2, v6
 
+    # heicUltraHDRConfigurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfiguration;
+    aput-object v22, v2, v25
+
+    # heicUltraHDRMinFrameDurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfigurationDuration;
+    aput-object v22, v2, v24
+
+    # heicUltraHDRStallDurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfigurationDuration;
+    aput-object v22, v2, v23
+
     const-class v22, [Landroid/hardware/camera2/params/HighSpeedVideoConfiguration;
 
     aput-object v22, v2, v3
 
     const-class v22, Landroid/hardware/camera2/params/ReprocessFormatsMap;
 
-    const/16 v21, 0x10
+    const/16 v21, 0x13
 
     aput-object v22, v2, v21
 
     sget-object v22, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
-    const/16 v20, 0x11
+    const/16 v20, 0x14
 
     aput-object v22, v2, v20
 
@@ -229,6 +250,18 @@
     const-class v22, [Landroid/hardware/camera2/params/StreamConfigurationDuration;
 
     aput-object v22, v2, v9
+
+    # heicUltraHDRConfigurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfiguration;
+    aput-object v22, v2, v25
+
+    # heicUltraHDRMinFrameDurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfigurationDuration;
+    aput-object v22, v2, v24
+
+    # heicUltraHDRStallDurations
+    const-class v22, [Landroid/hardware/camera2/params/StreamConfigurationDuration;
+    aput-object v22, v2, v23
 
     const-class v22, [Landroid/hardware/camera2/params/HighSpeedVideoConfiguration;
 
@@ -303,9 +336,16 @@
 
     aput-object v22, v2, v6
 
+    # heicUltraHDRConfigurations
+    aput-object v22, v2, v23
+    # heicUltraHDRMinFrameDurations
+    aput-object v22, v2, v24
+    # heicUltraHDRStallDurations
+    aput-object v22, v2, v25
+
     aput-object p12, v2, v3
 
-    const/16 v3, 0x10
+    const/16 v3, 0x13
 
     aput-object p13, v2, v3
 
@@ -314,7 +354,7 @@
 
     move-result-object v3
 
-    const/16 v4, 0x11
+    const/16 v4, 0x14
 
     aput-object v3, v2, v4
 
@@ -326,6 +366,9 @@
     goto :goto_1
 
     :cond_2
+    # Length of the legacy array
+    const/16 v3, 0xf
+
     new-array v2, v3, [Ljava/lang/Object;
 
     aput-object p0, v2, v19
