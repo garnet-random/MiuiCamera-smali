@@ -1,0 +1,73 @@
+.class public Li/u/a/a/a/b$g;
+.super Li/u/a/a/a/b$s;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Li/u/a/a/a/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, v0}, Li/u/a/a/a/b$s;-><init>(Ljava/lang/String;Li/u/a/a/a/b$g;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic b(Ljava/lang/Object;)F
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p0, p1}, Li/u/a/a/a/b$g;->d(Landroid/view/View;)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public bridge synthetic c(Ljava/lang/Object;F)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p0, p1, p2}, Li/u/a/a/a/b$g;->e(Landroid/view/View;F)V
+
+    return-void
+.end method
+
+.method public d(Landroid/view/View;)F
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getTranslationX()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public e(Landroid/view/View;F)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p2}, Landroid/view/View;->setTranslationX(F)V
+
+    return-void
+.end method

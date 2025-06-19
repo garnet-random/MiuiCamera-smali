@@ -1,0 +1,122 @@
+.class public final synthetic Lg/k3/u$k;
+.super Lg/e3/y/h0;
+.source "SourceFile"
+
+# interfaces
+.implements Lg/e3/x/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lg/k3/u;->K0(Lg/k3/m;Lg/e3/x/p;)Lg/k3/m;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1001
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lg/e3/y/h0;",
+        "Lg/e3/x/l<",
+        "Lg/k3/m<",
+        "+TR;>;",
+        "Ljava/util/Iterator<",
+        "+TR;>;>;"
+    }
+.end annotation
+
+.annotation runtime Lg/i0;
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final t:Lg/k3/u$k;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lg/k3/u$k;
+
+    invoke-direct {v0}, Lg/k3/u$k;-><init>()V
+
+    sput-object v0, Lg/k3/u$k;->t:Lg/k3/u$k;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 6
+
+    const-class v2, Lg/k3/m;
+
+    const/4 v1, 0x1
+
+    const-string v3, "iterator"
+
+    const-string v4, "iterator()Ljava/util/Iterator;"
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, Lg/e3/y/h0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lg/k3/m;
+
+    invoke-virtual {p0, p1}, Lg/k3/u$k;->j0(Lg/k3/m;)Ljava/util/Iterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j0(Lg/k3/m;)Ljava/util/Iterator;
+    .locals 0
+    .param p1    # Lg/k3/m;
+        .annotation build Ll/e/a/d;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lg/k3/m<",
+            "+TR;>;)",
+            "Ljava/util/Iterator<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation build Ll/e/a/d;
+    .end annotation
+
+    const-string p0, "p0"
+
+    invoke-static {p1, p0}, Lg/e3/y/l0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    invoke-interface {p1}, Lg/k3/m;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

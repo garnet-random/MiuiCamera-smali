@@ -1,0 +1,78 @@
+.class public Ll/a/b/a1/s/t;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ll/a/b/t0/e;
+.implements Ll/a/b/t0/f;
+
+
+# annotations
+.annotation build Lorg/apache/http/annotation/Immutable;
+.end annotation
+
+
+# instance fields
+.field private final a:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 3
+    invoke-direct {p0, v0}, Ll/a/b/a1/s/t;-><init>(Z)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-boolean p1, p0, Ll/a/b/a1/s/t;->a:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ll/a/b/f1/g;)Ll/a/b/t0/d;
+    .locals 0
+
+    .line 1
+    new-instance p1, Ll/a/b/a1/s/s;
+
+    iget-boolean p0, p0, Ll/a/b/a1/s/t;->a:Z
+
+    invoke-direct {p1, p0}, Ll/a/b/a1/s/s;-><init>(Z)V
+
+    return-object p1
+.end method
+
+.method public b(Ll/a/b/d1/j;)Ll/a/b/t0/d;
+    .locals 0
+
+    .line 1
+    new-instance p1, Ll/a/b/a1/s/s;
+
+    iget-boolean p0, p0, Ll/a/b/a1/s/t;->a:Z
+
+    invoke-direct {p1, p0}, Ll/a/b/a1/s/s;-><init>(Z)V
+
+    return-object p1
+.end method
+
+.method public c()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Ll/a/b/a1/s/t;->a:Z
+
+    return p0
+.end method

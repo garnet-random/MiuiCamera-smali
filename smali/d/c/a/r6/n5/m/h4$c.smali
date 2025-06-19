@@ -1,0 +1,27 @@
+.class public interface abstract Ld/c/a/r6/n5/m/h4$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Ld/c/a/r6/n5/m/h4;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "c"
+.end annotation
+
+
+# virtual methods
+.method public abstract updateResource(I)Ld/c/a/r6/n5/m/f4;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "newMode"
+        }
+    .end annotation
+.end method
